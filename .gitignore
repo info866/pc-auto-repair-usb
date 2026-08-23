@@ -1,0 +1,24 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+
+# Build / temp
+*.log
+**/logs/
+**/work-*/
+%TEMP%/
+
+# USB runtime artifacts (not source)
+AutoRepairUSB/media/AutoRepair/logs/
